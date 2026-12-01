@@ -8,10 +8,10 @@
     "start": "node ./dist/server/entry.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "11.1.9",
-    "@astrojs/preact": "6.1.1",
+    "@astrojs/node": "11.1.14",
+    "@astrojs/preact": "6.1.6",
     "@nanostores/preact": "1.1.1",
-    "astro": "7.4.4",
+    "astro": "7.4.13",
     "nanostores": "1.5.5",
     "preact": "10.29.8"
   }

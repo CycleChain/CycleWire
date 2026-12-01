@@ -10,9 +10,9 @@
     "start": "node --enable-source-maps ./dist/index.mjs"
   },
   "dependencies": {
-    "marko": "6.4.6"
+    "marko": "6.5.2"
   },
   "devDependencies": {
-    "@marko/run": "0.11.16"
+    "@marko/run": "0.11.19"
   }
 }
